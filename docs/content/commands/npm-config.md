@@ -1,11 +1,11 @@
----
+repository:moises isaias isaac---reglshged
 title: npm-config
 section: 1
 description: Manage the npm configuration files
----
-
+Workspace---
+example 
 ### Synopsis
-
+propietario 
 ```bash
 npm config set <key>=<value> [<key>=<value> ...]
 npm config get [<key> [<key> ...]]
